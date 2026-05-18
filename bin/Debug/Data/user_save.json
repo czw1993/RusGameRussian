@@ -1,0 +1,32 @@
+﻿{
+  "Nickname": "玩家",
+  "Level": 1,
+  "Experience": 80,
+  "Coins": 199,
+  "CurrentStage": 3,
+  "TotalQuestions": 8,
+  "CorrectAnswers": 8,
+  "BestCombo": 8,
+  "DailyCompletedWords": 8,
+  "DailyCompletedAlphabet": 0,
+  "DailyCompletedGrammar": 0,
+  "DailyCompletedListening": 0,
+  "ConsecutiveDays": 1,
+  "LastStudyDate": "2026-05-18",
+  "LearnedWords": [
+    319,
+    131,
+    59,
+    24,
+    535,
+    339,
+    31,
+    468
+  ],
+  "WrongRecords": [
+    
+  ],
+  "DailyRewardedIds": [
+    
+  ]
+}

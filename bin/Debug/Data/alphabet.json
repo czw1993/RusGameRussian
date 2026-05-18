@@ -1,0 +1,266 @@
+[
+  {
+    "Id": 1,
+    "Upper": "А",
+    "Lower": "а",
+    "Name": "a",
+    "SoundHint": "类似中文“啊”",
+    "Example": "арбуз 西瓜"
+  },
+  {
+    "Id": 2,
+    "Upper": "Б",
+    "Lower": "б",
+    "Name": "be",
+    "SoundHint": "浊辅音 b",
+    "Example": "банк 银行"
+  },
+  {
+    "Id": 3,
+    "Upper": "В",
+    "Lower": "в",
+    "Name": "ve",
+    "SoundHint": "浊辅音 v",
+    "Example": "вода 水"
+  },
+  {
+    "Id": 4,
+    "Upper": "Г",
+    "Lower": "г",
+    "Name": "ge",
+    "SoundHint": "浊辅音 g",
+    "Example": "город 城市"
+  },
+  {
+    "Id": 5,
+    "Upper": "Д",
+    "Lower": "д",
+    "Name": "de",
+    "SoundHint": "浊辅音 d",
+    "Example": "дом 房子"
+  },
+  {
+    "Id": 6,
+    "Upper": "Е",
+    "Lower": "е",
+    "Name": "ye",
+    "SoundHint": "常读 ye",
+    "Example": "еда 食物"
+  },
+  {
+    "Id": 7,
+    "Upper": "Ё",
+    "Lower": "ё",
+    "Name": "yo",
+    "SoundHint": "读 yo",
+    "Example": "ёлка 新年树"
+  },
+  {
+    "Id": 8,
+    "Upper": "Ж",
+    "Lower": "ж",
+    "Name": "zhe",
+    "SoundHint": "类似 zh",
+    "Example": "журнал 杂志"
+  },
+  {
+    "Id": 9,
+    "Upper": "З",
+    "Lower": "з",
+    "Name": "ze",
+    "SoundHint": "浊辅音 z",
+    "Example": "зима 冬天"
+  },
+  {
+    "Id": 10,
+    "Upper": "И",
+    "Lower": "и",
+    "Name": "i",
+    "SoundHint": "类似 i",
+    "Example": "имя 名字"
+  },
+  {
+    "Id": 11,
+    "Upper": "Й",
+    "Lower": "й",
+    "Name": "i kratkoye",
+    "SoundHint": "短 i",
+    "Example": "йогурт 酸奶"
+  },
+  {
+    "Id": 12,
+    "Upper": "К",
+    "Lower": "к",
+    "Name": "ka",
+    "SoundHint": "清辅音 k",
+    "Example": "книга 书"
+  },
+  {
+    "Id": 13,
+    "Upper": "Л",
+    "Lower": "л",
+    "Name": "el",
+    "SoundHint": "l 音",
+    "Example": "лампа 灯"
+  },
+  {
+    "Id": 14,
+    "Upper": "М",
+    "Lower": "м",
+    "Name": "em",
+    "SoundHint": "m 音",
+    "Example": "мама 妈妈"
+  },
+  {
+    "Id": 15,
+    "Upper": "Н",
+    "Lower": "н",
+    "Name": "en",
+    "SoundHint": "n 音",
+    "Example": "нос 鼻子"
+  },
+  {
+    "Id": 16,
+    "Upper": "О",
+    "Lower": "о",
+    "Name": "o",
+    "SoundHint": "重读 o",
+    "Example": "окно 窗户"
+  },
+  {
+    "Id": 17,
+    "Upper": "П",
+    "Lower": "п",
+    "Name": "pe",
+    "SoundHint": "清辅音 p",
+    "Example": "папа 爸爸"
+  },
+  {
+    "Id": 18,
+    "Upper": "Р",
+    "Lower": "р",
+    "Name": "er",
+    "SoundHint": "颤音 r",
+    "Example": "река 河"
+  },
+  {
+    "Id": 19,
+    "Upper": "С",
+    "Lower": "с",
+    "Name": "es",
+    "SoundHint": "清辅音 s",
+    "Example": "сыр 奶酪"
+  },
+  {
+    "Id": 20,
+    "Upper": "Т",
+    "Lower": "т",
+    "Name": "te",
+    "SoundHint": "清辅音 t",
+    "Example": "такси 出租车"
+  },
+  {
+    "Id": 21,
+    "Upper": "У",
+    "Lower": "у",
+    "Name": "u",
+    "SoundHint": "类似“乌”",
+    "Example": "утро 早晨"
+  },
+  {
+    "Id": 22,
+    "Upper": "Ф",
+    "Lower": "ф",
+    "Name": "ef",
+    "SoundHint": "f 音",
+    "Example": "фото 照片"
+  },
+  {
+    "Id": 23,
+    "Upper": "Х",
+    "Lower": "х",
+    "Name": "ha",
+    "SoundHint": "喉音 kh",
+    "Example": "хлеб 面包"
+  },
+  {
+    "Id": 24,
+    "Upper": "Ц",
+    "Lower": "ц",
+    "Name": "tse",
+    "SoundHint": "ts 音",
+    "Example": "центр 中心"
+  },
+  {
+    "Id": 25,
+    "Upper": "Ч",
+    "Lower": "ч",
+    "Name": "che",
+    "SoundHint": "ch 音",
+    "Example": "чай 茶"
+  },
+  {
+    "Id": 26,
+    "Upper": "Ш",
+    "Lower": "ш",
+    "Name": "sha",
+    "SoundHint": "sh 音",
+    "Example": "школа 学校"
+  },
+  {
+    "Id": 27,
+    "Upper": "Щ",
+    "Lower": "щ",
+    "Name": "shcha",
+    "SoundHint": "较软的 shch",
+    "Example": "щи 俄式白菜汤"
+  },
+  {
+    "Id": 28,
+    "Upper": "Ъ",
+    "Lower": "ъ",
+    "Name": "tvyordiy znak",
+    "SoundHint": "硬音符号",
+    "Example": "объект 对象"
+  },
+  {
+    "Id": 29,
+    "Upper": "Ы",
+    "Lower": "ы",
+    "Name": "y",
+    "SoundHint": "俄语特殊元音",
+    "Example": "сыр 奶酪"
+  },
+  {
+    "Id": 30,
+    "Upper": "Ь",
+    "Lower": "ь",
+    "Name": "myagkiy znak",
+    "SoundHint": "软音符号",
+    "Example": "день 白天"
+  },
+  {
+    "Id": 31,
+    "Upper": "Э",
+    "Lower": "э",
+    "Name": "e",
+    "SoundHint": "类似“诶”",
+    "Example": "это 这个"
+  },
+  {
+    "Id": 32,
+    "Upper": "Ю",
+    "Lower": "ю",
+    "Name": "yu",
+    "SoundHint": "读 yu",
+    "Example": "юг 南"
+  },
+  {
+    "Id": 33,
+    "Upper": "Я",
+    "Lower": "я",
+    "Name": "ya",
+    "SoundHint": "读 ya",
+    "Example": "яблоко 苹果"
+  }
+]
